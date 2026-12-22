@@ -44,7 +44,7 @@ Pra quem abre um app e já pensa "eu faria esse botão diferente".
 
 **Ferramentas:** Figma, TypeScript, React, Next.js, Tailwind CSS, Radix UI, Claude
 
-**Desafios recomendados:** [Agenda com dropdown](./desafios/agenda-dropdown.md),
+**Desafios recomendados:** [Agenda com drag n drop](./desafios/agenda-dragndrop.md),
 [Inbox de conversas](./desafios/inbox-conversas.md) ou
 [Editor de nota com template](./desafios/editor-nota.md)
 
@@ -96,7 +96,7 @@ mais próximos do dia a dia.
 
 ### Frontend
 
-- [Agenda com drag n drop](./desafios/agenda-dropdown.md)
+- [Agenda com drag n drop](./desafios/agenda-dragndrop.md)
 - [Inbox de conversas](./desafios/inbox-conversas.md)
 - [Editor de nota com template](./desafios/editor-nota.md)
 
