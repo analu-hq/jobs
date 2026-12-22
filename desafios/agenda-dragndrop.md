@@ -1,4 +1,4 @@
-# Agenda com dropdown
+# Agenda com drag n drop
 
 ## Contexto
 
@@ -16,6 +16,7 @@ horário já ter passado ou não.
 - [ ] Em cada consulta, um **menu de ações (⋯)** que segue as regras abaixo
 - [ ] Dados mockados (JSON ou uma API fake) com pelo menos 2 profissionais e 30 consultas, todos fictícios
 - [ ] Testes das regras do menu
+- [ ] drag n drop se possivel com um calendario
 
 ### Regras do menu de ações
 
