@@ -96,7 +96,7 @@ mais próximos do dia a dia.
 
 ### Frontend
 
-- [Agenda com dropdown](./desafios/agenda-dropdown.md)
+- [Agenda com drag n drop](./desafios/agenda-dropdown.md)
 - [Inbox de conversas](./desafios/inbox-conversas.md)
 - [Editor de nota com template](./desafios/editor-nota.md)
 
